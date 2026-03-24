@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Color tokens */
+  --dui-color-primary: #2563eb;
+  --dui-color-secondary: #1e293b;
+  --dui-color-surface: #ffffff;
+  --dui-color-surface-muted: #f8fafc;
+  --dui-color-background: #f4f6fb;
+  --dui-color-border: #e2e8f0;
+  --dui-color-text: #0f172a;
+  --dui-color-muted: #64748b;
+
+  /* Radius */
+  --dui-radius-sm: 6px;
+  --dui-radius-md: 10px;
+  --dui-radius-lg: 14px;
+  --dui-radius-pill: 999px;
+
+  /* Spacing scale */
+  --dui-space-xxs: 4px;
+  --dui-space-xs: 8px;
+  --dui-space-sm: 12px;
+  --dui-space-md: 16px;
+  --dui-space-lg: 24px;
+  --dui-space-xl: 32px;
+  --dui-space-xxl: 48px;
+
+  /* Typography */
+  --dui-font-family: 'Poppins', 'Inter', 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --dui-font-weight-regular: 400;
+  --dui-font-weight-medium: 500;
+  --dui-font-weight-semibold: 600;
+  --dui-font-size-sm: 14px;
+  --dui-font-size-md: 16px;
+  --dui-font-size-lg: 18px;
+  --dui-font-size-xl: 24px;
+
+  /* Elevation */
+  --dui-elevation-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --dui-elevation-md: 0 4px 8px rgba(15, 23, 42, 0.08);
+  --dui-elevation-lg: 0 10px 30px rgba(15, 23, 42, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--dui-font-family);
+  color: var(--dui-color-text);
+  background-color: var(--dui-color-background);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--dui-color-text);
+  margin: 0 0 var(--dui-space-sm);
+}
+
+p {
+  margin: 0 0 var(--dui-space-sm);
+  color: var(--dui-color-muted);
+}
+
+.dui-card-shadow {
+  box-shadow: var(--dui-elevation-md);
+  background: var(--dui-color-surface);
+  border-radius: var(--dui-radius-md);
+  border: 1px solid var(--dui-color-border);
+}
+
+.v-select__content {
+  box-shadow: 0 2px 6px rgb(15 23 42 / 8%) !important;
+}
+
+.v-list-item-title {
+  font-size: var(--dui-font-size-sm);
+}
+
+.v-list-item--density-default.v-list-item--one-line {
+  min-height: 32px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+.v-list-item--density-default {
+  min-height: 32px;
+}
+
+.v-select__content>.v-sheet {
+  padding: 0px 0px;
+}
+
+@supports selector(:focus-visible) {
+  .v-list-item::after {
+    border: none;
+  }
+}
+.v-select .v-select__selection-text {
+    font-size: var(--dui-font-size-sm);
+}
+.v-label {
+  font-size: var(--dui-font-size-sm);
+}
+
+/* Shadcn UI style backdrop for Dialogs and Overlays */
+.v-overlay__scrim,
+.v-navigation-drawer__scrim {
+  background-color: rgba(96, 96, 96, 0.333) !important;
+  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: blur(4px) !important;
+  opacity: 1 !important;
+}
+
+/* Ensure Vuetify's fade transitions still work despite the !important opacity */
+.fade-transition-enter-from,
+.fade-transition-leave-to,
+.v-overlay-transition-enter-from,
+.v-overlay-transition-leave-to,
+.dialog-transition-enter-from,
+.dialog-transition-leave-to,
+.dialog-bottom-transition-enter-from,
+.dialog-bottom-transition-leave-to,
+.v-navigation-drawer__scrim.fade-transition-enter-from,
+.v-navigation-drawer__scrim.fade-transition-leave-to {
+  opacity: 0 !important;
+}
+.v-text-field input {
+  padding-left: 4px !important;
+}
+.dui-field__label {
+  display: inline-block;
+  color: #919191;
+  font-weight: 500;
+  font-size: 0.82rem;
+  padding-left: var(--dui-space-md, 16px);
+}
